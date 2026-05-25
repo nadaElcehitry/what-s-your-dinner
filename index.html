@@ -1,0 +1,175 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8">
+    <!-- meta description -->
+  <meta name="description" content="What's for Dinner - A premium culinary platform showcasing delicious recipes with a modern, responsive design. Experience seamless navigation to find your next favorite meal, from healthy bowls to classic comfort food.">
+<meta name="keywords" content="Recipes, Cooking, Dinner Ideas, Food, Ingredients, Nutrition, Chef Tips, Meal Prep, Healthy Eating, Delicious Meals">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <!-- google fonts -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Roboto:ital,wght@0,100..900;1,100..900&display=swap"
+    rel="stylesheet">
+  <!-- fontawesome -->
+  <link rel="stylesheet" href="./css/all.min.css">
+  <!--bootsrap link  -->
+  <link rel="stylesheet" href="./css/bootstrap.min.css">
+  <!-- main css -->
+  <link rel="stylesheet" href="./css/style.css">
+  <title>Document</title>
+</head>
+
+<body>
+  <nav class="navbar navbar-expand-lg bg-white py-3  shadow-sm ">
+    <div class="container">
+      <a class="navbar-brand d-flex gap-2" href="#">
+        <span class="fa-stack fa-lg ">
+          <i class="fa-solid fa-circle fa-stack-2x "></i>
+          <i class="fa-solid fa-utensils fa-stack-1x fa-inverse fa-sm"></i></span>
+        <div class=" d-flex flex-column first-title ">
+          <h1 class="fw-bold">What's For Dinner</h1>
+          <span class=" text-muted">Your daily meal inspiration</span>
+        </div>
+      </a>
+      <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarSupportedContent"
+        aria-controls="navbarSupportedContent" aria-expanded="false" aria-label="Toggle navigation">
+        <i class="fa-solid fa-bars text-dark"></i>
+      </button>
+      <div class="collapse navbar-collapse" id="navbarSupportedContent">
+        <ul class="navbar-nav ms-auto gap-2 mb-2 mb-lg-0 ">
+
+          <li class="nav-item">
+            <a class="nav-link" href="#">
+              <i class="fa-solid fa-bookmark"></i>
+            </a>
+          </li>
+          <li class="nav-item">
+            <a class="nav-link" href="#">
+              <i class="fa-solid fa-clock-rotate-left"></i>
+            </a>
+          </li>
+          <li class="nav-item">
+            <a class="nav-link" href="#"><i class="fa-solid fa-gear"></i></a>
+          </li>
+          <li class="nav-item">
+            <div class="first-image rounded-circle">
+              <img src="./image/imgi_6_avatar-2-CwUcGkzI.jpg " class="w-100 rounded-circle " alt="person info">
+            </div>
+          </li>
+
+        </ul>
+      </div>
+    </div>
+  </nav>
+  
+<section class="py-5">
+<div class="container">
+  <div class="content rounded-start-5 ">
+<div class="row">
+  <div class=" col-12 col-lg-6 ">
+   <div class="content-image position-relative"> 
+    <div class="review-badge d-flex align-items-center gap-1">
+        <i class="fa-solid fa-star text-warning"></i>
+        <strong id="recipeRating">4.6</strong>
+        <span id="recipeReviews" class="text-muted small">(421 reviews)</span>
+    </div>
+    <img src="" id="mainRecipeImg" class="rounded-start-5 w-100" alt="Recipe Image">
+    
+    <div class="recipe-stats-card d-flex justify-content-around align-items-center">
+        <div class="text-center">
+            <i class="fa-solid fa-clock text-orange"></i>
+            <p class="mb-0 small text-muted">Prep Time</p>
+            <strong id="prepTime">15 min</strong>
+        </div>
+        <div class="text-center">
+            <i class="fa-solid fa-utensils text-danger"></i>
+            <p class="mb-0 small text-muted">Cook Time</p>
+            <strong id="cookTime">20 min</strong>
+        </div>
+        <div class="text-center">
+            <i class="fa-solid fa-users text-primary"></i>
+            <p class="mb-0 small text-muted">Servings</p>
+            <strong id="servings">4 people</strong>
+        </div>
+    </div>
+</div>
+  </div>
+  <div class="col-12 col-lg-6 header py-5 ">
+    <div class="title-span px-4 pb-3">
+    <span  id="mainRecipespan"></span>
+    <span id="mainRecipecountry" class=" ms-2 "></span>
+</div>
+<div class="d-flex justify-content-between icon-second">
+<div class="title px-4">
+<h2 id="mainRecipeTitle"></h2>
+ <p id="mainRecipeDesc" class="text-muted"></p>
+ <div id="recipeAlert" class="alert alert-danger d-none">
+  <i class="fa-solid fa-triangle-exclamation me-2"></i>
+       <span id="alertText"> </span>
+    </div>
+</div>
+<div class="d-flex gap-2">
+  <span class="fa-stack fa-lg">
+  <i class="fa-solid fa-square fa-stack-2x"></i>
+  <i class="fa-solid fa-bookmark fa-stack-1x fa-inverse"></i>
+</span>
+<span class="fa-stack fa-lg">
+  <i class="fa-solid fa-square fa-stack-2x"></i>
+  <i class="fa-solid fa-share-nodes fa-stack-1x fa-inverse"></i>
+</span>
+</div>
+</div>
+<!-- navs and tabs -->
+ <ul class="nav nav-pills mb-3 justify-content-center custom-service-tabs d-flex gap-0" id="pills-tab" role="tablist">
+  <li class="nav-item" role="presentation">
+    <button class="nav-link active" id="pills-home-tab" data-bs-toggle="pill" data-bs-target="#pills-home" type="button" role="tab" aria-controls="pills-home" aria-selected="true">
+      <i class="fa-solid fa-list-check"></i> Ingredients</button>
+  </li>
+  <li class="nav-item" role="presentation">
+    <button class="nav-link" id="pills-profile-tab" data-bs-toggle="pill" data-bs-target="#pills-profile" type="button" role="tab" aria-controls="pills-profile" aria-selected="false">
+      <i class="fa-solid fa-book-open"></i> Instructions</button>
+  </li>
+  <li class="nav-item" role="presentation">
+    <button class="nav-link" id="pills-contact-tab" data-bs-toggle="pill" data-bs-target="#pills-contact" type="button" role="tab" aria-controls="pills-contact" aria-selected="false">
+      <i class="fa-solid fa-chart-pie"></i> Nuritrion</button>
+  </li>
+  <li class="nav-item" role="presentation">
+    <button class="nav-link" id="pills-chef-tab" data-bs-toggle="pill" data-bs-target="#pills-chef" type="button" role="tab" aria-controls="pills-chef" aria-selected="false">
+     <i class="fa-solid fa-lightbulb"></i> Chef's Tips</button>
+  </li>
+</ul>
+<div class="tab-content  " id="pills-tabContent">
+  <div class="tab-pane fade show active" id="pills-home" role="tabpanel" aria-labelledby="pills-home-tab" tabindex="0">
+
+    <ul id="ingredientsList" class=" rounded-3"></ul>
+  </div>
+  <div class="tab-pane fade" id="pills-profile" role="tabpanel" aria-labelledby="pills-profile-tab" tabindex="0">
+    <ul id="instructionsList"></ul>
+      </div>
+<div class="tab-pane fade" id="pills-contact" role="tabpanel" aria-labelledby="pills-contact-tab" tabindex="0">
+    <div id="nutritionContainer" class="row g-3">
+        </div>
+</div>
+  <div class="tab-pane fade" id="pills-chef" role="tabpanel" aria-labelledby="pills-chef-tab" tabindex="0">
+    <ul id="chefList"></ul>
+
+  </div>
+
+</div>
+    <hr class="border-secondary mt-5 w-80 m-auto">
+
+<button class="btn btn-primary" onclick="nextRecipe()">
+    <i class="fa-solid fa-rotate"></i> Try Another Recipe
+</button>
+  </div>
+</div>
+</div>
+</div>
+</section>
+  <script src="./js/bootstrap.bundle.min.js"></script>
+  <script src="./js/index.js"></script>
+</body>
+
+</html>
